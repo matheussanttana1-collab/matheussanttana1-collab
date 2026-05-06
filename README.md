@@ -11,8 +11,8 @@ Acredito que um bom software vai muito além de fazer o código compilar. Nos me
 ### 💻 Tecnologias & Ferramentas
 * **Linguagens & Ecossistema:** C#, .NET 8+, Entity Framework Core
 * **Banco de Dados:** MySQL, Bancos Relacionais
-* **Arquitetura & Design:** DDD, Clean Architecture, CQRS (se aplicável), RESTful APIs
-* **Ferramentas:** Git, GitHub, Postman/Swagger
+* **Arquitetura & Design:** DDD, Clean Architecture, CQRS (se aplicável), RESTful APIs, CI / CD
+* **Ferramentas:** Git, GitHub, Postman/Swagger, Docker, Github Actions
 
 ### 🚀 O que estou construindo
 Atualmente, gosto de sair do "modo tutorial" e focar em projetos que resolvem problemas do mundo real. Tenho trabalhado no desenvolvimento de APIs de agendamento que envolvem mensageria automatizada via WhatsApp e disparo de e-mails, além de explorar o consumo e persistência de dados de APIs públicas.
